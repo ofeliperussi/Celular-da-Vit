@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Android</title>
+
+<link
+rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<div class="phone">
+
+<div class="camera-hole"></div>
+
+<div id="statusBar">
+
+<div class="left-status">
+
+<span id="hora">
+09:41
+</span>
+
+</div>
+
+<div class="right-status">
+
+<span>📶</span>
+
+<span>5G</span>
+
+<span>📡</span>
+
+<span id="battery">
+🔋100%
+</span>
+
+</div>
+
+</div>
+
+<!-- ========================= -->
+
+<!-- TELA DE BLOQUEIO -->
+
+<!-- ========================= -->
+
+<section
+id="lockScreen"
+class="screen active">
+
+<div class="wallpaper"></div>
+
+<div class="overlay"></div>
+
+<div class="lock-content">
+
+<div class="clock">
+
+<h1 id="clockText">
+
+09:41
+
+</h1>
+
+<p id="dateText">
+
+Quinta-feira,
+17 de janeiro
+
+</p>
+
+</div>
+
+<div class="unlock-text">
+
+Digite sua senha
+
+</div>
+
+<div id="pinDots">
+
+<span></span>
+
+<span></span>
+
+<span></span>
+
+<span></span>
+
+</div>
+
+<div class="pinPad">
+
+<button onclick="addNumber(1)">1</button>
+
+<button onclick="addNumber(2)">2</button>
+
+<button onclick="addNumber(3)">3</button>
+
+<button onclick="addNumber(4)">4</button>
+
+<button onclick="addNumber(5)">5</button>
+
+<button onclick="addNumber(6)">6</button>
+
+<button onclick="addNumber(7)">7</button>
+
+<button onclick="addNumber(8)">8</button>
+
+<button onclick="addNumber(9)">9</button>
+
+<button onclick="clearPin()">
+
+⌫
+
+</button>
+
+<button onclick="addNumber(0)">
+
+0
+
+</button>
+
+<button onclick="unlock()">
+
+✔
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+<!-- ========================= -->
+<!-- TELA INICIAL -->
+<!-- ========================= -->
+
+<section id="homeScreen" class="screen">
+
+    <div class="home-wallpaper"></div>
+
+    <div class="home-overlay"></div>
+
+    <div class="home-content">
+
+        <div class="searchBar">
+            <span>🔍 Pesquisar</span>
+            <span>🎤</span>
+        </div>
+
+        <div class="appsGrid">
+
+            <div class="app" onclick="openMessages()">
+                <div class="icon green">💬</div>
+                <span>Mensagens</span>
+            </div>
+
+            <div class="app" onclick="openPhotos()">
+                <div class="icon blue">🖼️</div>
+                <span>Fotos</span>
+            </div>
+
+            <div class="app" onclick="openPhone()">
+                <div class="icon lime">📞</div>
+                <span>Telefone</span>
+            </div>
+
+            <div class="app" onclick="openContacts()">
+                <div class="icon orange">👤</div>
+                <span>Contatos</span>
+            </div>
+
+            <div class="app" onclick="openSettings()">
+                <div class="icon gray">⚙️</div>
+                <span>Ajustes</span>
+            </div>
+
+            <div class="app">
+                <div class="icon purple">📷</div>
+                <span>Câmera</span>
+            </div>
+
+            <div class="app">
+                <div class="icon red">🎵</div>
+                <span>Música</span>
+            </div>
+
+            <div class="app">
+                <div class="icon yellow">🗂️</div>
+                <span>Arquivos</span>
+            </div>
+
+        </div>
+
+        <div class="dock">
+
+            <div class="dockIcon">📞</div>
+
+            <div class="dockIcon" onclick="openMessages()">
+                💬
+            </div>
+
+            <div class="dockIcon" onclick="openPhotos()">
+                🖼️
+            </div>
+
+            <div class="dockIcon">
+                🌐
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ========================= -->
+<!-- MENSAGENS -->
+<!-- ========================= -->
+
+<section id="messagesScreen" class="screen">
+
+    <div class="appHeader">
+
+        <button class="backButton" onclick="goHome()">
+            ←
+        </button>
+
+        <h2>Mensagens</h2>
+
+    </div>
+
+    <div class="conversationList">
+
+        <div class="conversation"
+             onclick="openChat('amor')">
+
+            <div class="avatar green">
+                ❤️
+            </div>
+
+            <div class="conversationInfo">
+
+                <strong>Amor</strong>
+
+                <small>
+                    Eu vou acabar com você
+                </small>
+
+            </div>
+
+        </div>
+
+        <div class="conversation"
+             onclick="openChat('joel')">
+
+            <div class="avatar blue">
+                J
+            </div>
+
+            <div class="conversationInfo">
+
+                <strong>Cliente Joel</strong>
+
+                <small>
+                    Consegue entregar hoje?
+                </small>
+
+            </div>
+
+        </div>
+
+        <div class="conversation"
+             onclick="openChat('marilia')">
+
+            <div class="avatar pink">
+                M
+            </div>
+
+            <div class="conversationInfo">
+
+                <strong>Marília</strong>
+
+                <small>
+                    Até amanhã 😊
+                </small>
+
+            </div>
+
+        </div>
+
+        <div class="conversation"
+             onclick="openChat('jayne')">
+
+            <div class="avatar orange">
+                J
+            </div>
+
+            <div class="conversationInfo">
+
+                <strong>Jayne</strong>
+
+                <small>
+                    Depois me liga.
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- CONVERSA -->
+<!-- ========================= -->
+
+<section id="chatScreen"
+         class="screen">
+
+    <div class="appHeader">
+
+        <button
+        class="backButton"
+        onclick="openMessages()">
+
+            ←
+
+        </button>
+
+        <h2 id="chatTitle">
+
+        </h2>
+
+    </div>
+
+    <div id="chatMessages"
+         class="chatMessages">
+
+    </div>
+
+</section>
+<!-- ========================= -->
+<!-- FOTOS -->
+<!-- ========================= -->
+
+<section id="photosScreen" class="screen">
+
+    <div class="appHeader">
+
+        <button class="backButton" onclick="goHome()">
+            ←
+        </button>
+
+        <h2>Fotos</h2>
+
+    </div>
+
+    <div class="albumList">
+
+        <div class="album" onclick="openAlbum()">
+
+            <div class="albumCover">
+
+                📁
+
+            </div>
+
+            <div>
+
+                <strong>Dia 17/01/2026 - Itália</strong><br>
+
+                <small>6 fotos</small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- ÁLBUM -->
+<!-- ========================= -->
+
+<section id="albumScreen" class="screen">
+
+    <div class="appHeader">
+
+        <button class="backButton" onclick="openPhotos()">
+            ←
+        </button>
+
+        <h2>Dia 17/01/2026 - Itália</h2>
+
+    </div>
+
+    <div class="gallery">
+
+        <img src="fotos/gato1.jpg" onclick="viewPhoto(this.src)">
+        <img src="fotos/gato2.jpg" onclick="viewPhoto(this.src)">
+        <img src="fotos/gato3.jpg" onclick="viewPhoto(this.src)">
+        <img src="fotos/gato4.jpg" onclick="viewPhoto(this.src)">
+        <img src="fotos/gato5.jpg" onclick="viewPhoto(this.src)">
+        <img src="fotos/gato6.jpg" onclick="viewPhoto(this.src)">
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- FOTO EM TELA CHEIA -->
+<!-- ========================= -->
+
+<section id="viewerScreen" class="screen">
+
+    <div class="viewerTop">
+
+        <button class="backButton" onclick="openAlbum()">
+
+            ←
+
+        </button>
+
+    </div>
+
+    <img id="viewerImage" class="viewerImage">
+
+</section>
+
+<!-- ========================= -->
+<!-- TELEFONE -->
+<!-- ========================= -->
+
+<section id="phoneScreen" class="screen">
+
+    <div class="appHeader">
+
+        <button class="backButton" onclick="goHome()">
+
+            ←
+
+        </button>
+
+        <h2>Telefone</h2>
+
+    </div>
+
+    <div class="phoneContent">
+
+        <h1>📞</h1>
+
+        <p>Nenhuma chamada recente.</p>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- CONTATOS -->
+<!-- ========================= -->
+
+<section id="contactsScreen" class="screen">
+
+    <div class="appHeader">
+
+        <button class="backButton" onclick="goHome()">
+
+            ←
+
+        </button>
+
+        <h2>Contatos</h2>
+
+    </div>
+
+    <div class="contactList">
+
+        <div class="contact">
+            ❤️ Amor
+        </div>
+
+        <div class="contact">
+            👤 Cliente Joel
+        </div>
+
+        <div class="contact">
+            👩 Marília
+        </div>
+
+        <div class="contact">
+            👩 Jayne
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- CONFIGURAÇÕES -->
+<!-- ========================= -->
+
+<section id="settingsScreen" class="screen">
+
+    <div class="appHeader">
+
+        <button class="backButton" onclick="goHome()">
+
+            ←
+
+        </button>
+
+        <h2>Configurações</h2>
+
+    </div>
+
+    <div class="settingsList">
+
+        <div class="settingItem">
+            🌐 Wi-Fi
+        </div>
+
+        <div class="settingItem">
+            📶 Rede móvel
+        </div>
+
+        <div class="settingItem">
+            🔋 Bateria
+        </div>
+
+        <div class="settingItem">
+            🔔 Notificações
+        </div>
+
+        <div class="settingItem">
+            🌙 Tema escuro
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Barra de navegação Android -->
+
+<div id="androidNav">
+
+    <button onclick="historyBack()">
+
+        ◁
+
+    </button>
+
+    <button onclick="goHome()">
+
+        ○
+
+    </button>
+
+    <button>
+
+        ▢
+
+    </button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
